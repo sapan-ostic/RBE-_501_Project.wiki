@@ -12,7 +12,7 @@ cd build/
 cmake -D CMAKE_BUILD_TYPE=Release -D RBDL_BUILD_ADDON_URDFREADER=ON -D RBDL_BUILD_PYTHON_WRAPPER=ON ../
 make -j4
 sudo make install
-cd /python
+cd python/
 sudo cp rbdl.so /usr/local/lib/python2.7/dist-packages
 ```
 
